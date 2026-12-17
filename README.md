@@ -1,4 +1,3 @@
-
 # SmartHire – AI-Powered Recruitment Platform
 
 **Streamlining resume screening and candidate evaluation with AI-assisted insights.**
@@ -77,7 +76,7 @@ Allows recruiters to export candidate evaluation data in:
 |---|---|
 | Frontend | React, JavaScript |
 | Build Tool | Vite |
-| AI | Claude / LLM-based resume evaluation |
+| AI | Puter.js AI |
 | Resume Parsing | PDF.js, Mammoth.js |
 | Data Export | SheetJS |
 | Deployment | Vercel |
@@ -102,7 +101,6 @@ This project was developed collaboratively by:
 | Yerra Prasanna | [@prassu-codes](https://github.com/prassu-codes) |
 | Yenneti Jahnavi | [@yennetijahnavi-AI28](https://github.com/yennetijahnavi-AI28) |
 | Vaibhav Ranga Sai | [@vaibhav28-eng](https://github.com/vaibhav28-eng) |
-
 
 ## Acknowledgements
 
